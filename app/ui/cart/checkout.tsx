@@ -22,7 +22,7 @@ export default function Checkout({className}:Props){
             {cart.map((cartItemInfo:CartItem)=>{
                         return <div className="grid grid-rows-2 grid-cols-2 bg-gray-700 rounded-[20] p-3 text-white">
                             <div className='row-start-1 col-start-1 truncate'> {cartItemInfo.product.title}</div>
-                            <div className='row-start-1 col-start-2 text-right'>${cartItemInfo.quantity*Number(cartItemInfo.product.price)}</div>
+                            <div className='row-start-1 col-start-2 text-right'>${(cartItemInfo.quantity*Number(cartItemInfo.product.price)).toFixed(2)}</div>
                             <div className='row-start-2 col-span-2 text-blue-300'>Qty: {cartItemInfo.quantity}</div>
                             
                         </div>

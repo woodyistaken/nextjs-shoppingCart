@@ -28,7 +28,6 @@ export function CartProvider({children}:{children:ReactNode}){
 
         const newCartItem:CartItem={product:product,quantity:0}
         setCart([...cart,newCartItem])
-        console.log(cart)
     }
 
     function removeFromCart(product:Product){

@@ -29,8 +29,8 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        <Header/>
         <CartProvider>
+        <Header/>
           {children}
         </CartProvider>
       </body>
